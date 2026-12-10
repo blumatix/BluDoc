@@ -3,43 +3,45 @@
 Complete list of all document details that can appear in a BluDoc. Items are structural containers (indented bullets show their child fields).
 
 
-- Invoice.Id
-- Contract.Id
-- Invoice.Date
+- Invoice.Id (BT-1)
+- Contract.Id (BT-12)
+- Invoice.Date (BT-2)
 - Invoice.Type
-- SenderOrder.Id
-- ReceiverOrder.Id
+- InvoiceTypeCode.Type (BT-3)
+- SenderOrder.Id (BT-14)
+- ReceiverOrder.Id (BT-13)
 - ReceiverOrder.Date
+- DeliveryNote.Id (BT-16)
 - DeliveryNote.Date
 - BankStatement.Date
 - Balance.Amount
 - Tour.Id
 - HAWB.Id
-- Sender.VatId
-- Receiver.VatId
-- Sender.TaxId
+- Sender.VatId (BT-31)
+- Receiver.VatId (BT-48)
+- Sender.TaxId (BT-32)
 - Receiver.TaxId
 - Sender.Id
 - Receiver.Id
 - Sender.Country
 - Receiver.Country
 - IntraCompany.Flag
-- GrandTotal.Amount
+- GrandTotal.Amount (BT-112)
 - GrandTotalConverted.Amount
-- PaymentReference.Id
-- Payment.Amount
+- PaymentReference.Id (BT-83)
+- Payment.Amount (BT-115)
 - PaymentStatus.Type
 - PaymentMethod.Type
-- ReferencedInvoice.Id
-- CostCenter.Id
-- Customer.Id
+- ReferencedInvoice.Id (BT-25)
+- CostCenter.Id (BT-19)
+- Customer.Id (BT-46)
 - Customer.Name
-- CompanyRegistration.Id
+- CompanyRegistration.Id (BT-30)
 - VatExemption.Type
 - Vat.Item
-  - Vat.Rate
-  - Net.Amount
-  - Vat.Amount
+  - Vat.Rate (BT-119)
+  - Net.Amount (BT-116)
+  - Vat.Amount (BT-117)
 - VatConverted.Item
   - Vat.Rate
   - Net.Amount
@@ -50,11 +52,11 @@ Complete list of all document details that can appear in a BluDoc. Items are str
   - Target.Currency
   - ExchangeRate.Decimal
 - Due.Item
-  - Due.Date
+  - Due.Date (BT-9)
   - Due.Duration
 - Discount.Item
-  - Discount.Rate
-  - Discount.Amount
+  - Discount.Rate (BT-94)
+  - Discount.Amount (BT-92)
 - Payment.Discount.Item
   - Due.Item
     - Due.Date
@@ -63,26 +65,28 @@ Complete list of all document details that can appear in a BluDoc. Items are str
     - Discount.Rate
     - Discount.Amount
 - DeliveryDate.Item
-  - Delivery.Date
+  - Delivery.Date (BT-72)
   - Delivery.Week
-  - DeliveryPeriodStart.Date
-  - DeliveryPeriodEnd.Date
+  - DeliveryPeriodStart.Date (BT-73)
+  - DeliveryPeriodEnd.Date (BT-74)
 - Shipping.Date
 - NetTotal.Amount
 - GrossTotal.Amount
 - Order.Date
+- Currency (BT-5)
 - Line.Item
-  - Position.Id
-  - Article.Id
-  - ReceiverArticle.Id
-  - ArticleDescription.String
-  - Quantity.Decimal
-  - Unit.SmallAmount
+  - Position.Id (BT-126)
+  - Article.Id (BT-155)
+  - ReceiverArticle.Id (BT-156)
+  - ArticleDescription.String (BT-153)
+  - Quantity.Decimal (BT-129)
+  - Unit.SmallAmount (BT-146)
   - Total.Amount
+  - NetTotal.Amount (BT-131)
   - Order.Id
   - DeliveryNote.Id
-  - Unit.Type
-  - Vat.Rate
+  - Unit.Type (BT-130)
+  - Vat.Rate (BT-152)
   - Article.Type
   - DeliveryDate.Item
     - Delivery.Date
@@ -93,12 +97,12 @@ Complete list of all document details that can appear in a BluDoc. Items are str
     - Discount.Rate
     - Discount.Amount
   - Charge.String
-  - Origin.Country
+  - Origin.Country (BT-159)
   - CustomsTariff.Id
   - HsnCode.Id
 - BankAccount.Item
-  - Bank.Iban
-  - Bank.Bic
+  - Bank.Iban (BT-84)
+  - Bank.Bic (BT-86)
   - Bank.Id
   - Account.Id
 - Contact.Item
@@ -114,28 +118,28 @@ Complete list of all document details that can appear in a BluDoc. Items are str
   - Contact.Phone
   - Contact.Fax
 - Sender.Contact.Item
-  - Contact.Name
-  - Attention.Name
-  - Contact.Street
-  - Contact.ZipCode
-  - Contact.City
-  - Contact.Region
-  - Contact.Country
+  - Contact.Name (BT-27)
+  - Attention.Name (BT-41)
+  - Contact.Street (BT-35)
+  - Contact.ZipCode (BT-38)
+  - Contact.City (BT-37)
+  - Contact.Region (BT-39)
+  - Contact.Country (BT-40)
   - Contact.Website
-  - Contact.Email
-  - Contact.Phone
+  - Contact.Email (BT-43)
+  - Contact.Phone (BT-42)
   - Contact.Fax
 - Receiver.Contact.Item
-  - Contact.Name
-  - Attention.Name
-  - Contact.Street
-  - Contact.ZipCode
-  - Contact.City
-  - Contact.Region
-  - Contact.Country
+  - Contact.Name (BT-44)
+  - Attention.Name (BT-56)
+  - Contact.Street (BT-50)
+  - Contact.ZipCode (BT-53)
+  - Contact.City (BT-52)
+  - Contact.Region (BT-54)
+  - Contact.Country (BT-55)
   - Contact.Website
-  - Contact.Email
-  - Contact.Phone
+  - Contact.Email (BT-58)
+  - Contact.Phone (BT-57)
   - Contact.Fax
 - Delivery.Contact.Item
   - Contact.Name
@@ -169,9 +173,9 @@ Complete list of all document details that can appear in a BluDoc. Items are str
   - Code.Type
   - Raw.String
 - Surcharge.Item
-  - Surcharge.Type
-  - Surcharge.Rate
-  - Surcharge.Amount
+  - Surcharge.Type (BT-104)
+  - Surcharge.Rate (BT-101)
+  - Surcharge.Amount (BT-99)
 - Invoice.Contact.Item
   - Contact.Name
   - Attention.Name
