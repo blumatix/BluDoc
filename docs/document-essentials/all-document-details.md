@@ -1,6 +1,6 @@
 # All Document Details
 
-List of the document details of the general BluDoc definition. Customer-specific fields are not listed. Items are structural containers (indented bullets show their child fields). A number such as BT-1 is the matching business term of the e-invoicing standard EN 16931.
+List of the document details of the general BluDoc definition. Customer-specific fields are not listed. Items are structural containers (indented bullets show their child fields). The number in brackets, e.g. (BT-1), is only a reference to the matching business term of the e-invoicing standard EN 16931. It is not part of the name: use `Invoice.Id`, not `Invoice.Id (BT-1)`.
 
 
 - Invoice.Id (BT-1)
