@@ -1,6 +1,6 @@
 # All Document Details
 
-Complete list of all document details that can appear in a BluDoc. Items are structural containers (indented bullets show their child fields).
+List of the document details of the general BluDoc definition. Customer-specific fields are not listed. Items are structural containers (indented bullets show their child fields). The number in brackets, e.g. (BT-1), is only a reference to the matching business term of the e-invoicing standard EN 16931. It is not part of the name: use `Invoice.Id`, not `Invoice.Id (BT-1)`.
 
 
 - Invoice.Id (BT-1)
@@ -11,6 +11,10 @@ Complete list of all document details that can appear in a BluDoc. Items are str
 - SenderOrder.Id (BT-14)
 - ReceiverOrder.Id (BT-13)
 - ReceiverOrder.Date
+- Patent.Id
+- InvoiceRegistration.Item
+  - InvoiceRegistration.Id
+  - InvoiceRegistration.Type
 - DeliveryNote.Id (BT-16)
 - DeliveryNote.Date
 - BankStatement.Date
@@ -70,10 +74,9 @@ Complete list of all document details that can appear in a BluDoc. Items are str
   - DeliveryPeriodStart.Date (BT-73)
   - DeliveryPeriodEnd.Date (BT-74)
 - Shipping.Date
-- NetTotal.Amount
 - GrossTotal.Amount
+- Order.Id
 - Order.Date
-- Currency (BT-5)
 - Line.Item
   - Position.Id (BT-126)
   - Article.Id (BT-155)
@@ -159,6 +162,8 @@ Complete list of all document details that can appear in a BluDoc. Items are str
 - Staff.Name
 - ConstructionSite.String
 - Signature.Bool
+- Total.Duration
+- Info.String
 - WorkDay.Item
   - Date
   - Start.Time
@@ -167,8 +172,14 @@ Complete list of all document details that can appear in a BluDoc. Items are str
   - Info.String
 - OrderConfirmation.Id
 - OrderConfirmation.Date
+- Currency (BT-5)
+- EInvoice.Item
+  - EInvoice.Version.String
+  - EInvoice.Type
+  - EInvoice.ValidationStatus.String
 - QRCode.Item
   - Code.Type
+  - Raw.String
 - Barcode.Item
   - Code.Type
   - Raw.String
@@ -241,6 +252,7 @@ Some details can contain different fields depending on their type (e.g. QR code 
 
 - QRCode.Item
   - Code.Type (=`ChineseQR`)
+  - Raw.String
   - InvoiceCode.Id
   - Invoice.Id
   - Invoice.Date
@@ -249,6 +261,7 @@ Some details can contain different fields depending on their type (e.g. QR code 
 
 - QRCode.Item
   - Code.Type (=`IndianQR`)
+  - Raw.String
   - Sender.VatId
   - Receiver.VatId
   - Invoice.Id
@@ -262,6 +275,7 @@ Some details can contain different fields depending on their type (e.g. QR code 
 
 - QRCode.Item
   - Code.Type (=`PeruQR`)
+  - Raw.String
   - Sender.TaxId
   - ReceiptDocument.Type
   - Invoice.Id
