@@ -11,6 +11,7 @@ This page lists the default document essentials for this doctype.
 - Contract.Id (1..1)
 - Invoice.Date (1..1)
 - Invoice.Type (1..1)
+- InvoiceTypeCode.Type (1..1)
 - Currency (1..1)
 - ReceiverOrder.Id (1..*)
 - ReceiverOrder.Date (0..1)
@@ -52,6 +53,7 @@ This page lists the default document essentials for this doctype.
   - Quantity.Decimal
   - Unit.SmallAmount
   - Total.Amount
+  - NetTotal.Amount
   - Order.Id
   - DeliveryNote.Id (0..1)
   - Unit.Type
