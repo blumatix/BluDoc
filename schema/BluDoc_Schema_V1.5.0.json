@@ -94,7 +94,8 @@
         "properties": {
           "Label": {
             "type": "string",
-            "description": "The label of the document essential."
+            "pattern": "^[A-Za-z0-9.]+$",
+            "description": "The label of the document essential. Only letters (A to Z, a to z), digits and dots, e.g. Invoice.Id."
           },
           "Value": {
             "type": [ "string", "null" ],

@@ -49,6 +49,9 @@ Additionally, BluDoc provides pre-defined **DocumentEssentials** schemas for com
 ## Concise, Readable
 BluDoc content and structure is easy to read and understand.
 
+## Field Names
+A field name (`Label`) has only letters (A to Z, a to z), digits and dots, e.g. `Invoice.Id`. A BluDoc with any other character in a field name, e.g. a space, a bracket or an umlaut, is invalid. Write names exactly as in the lists of document essentials: an unknown name does not make the BluDoc invalid, but the field is not recognized.
+
 ## Optional
 BluDoc provides a structure. To what extent you use it is up to you; the JSON schema includes mainly optional elements.
 
